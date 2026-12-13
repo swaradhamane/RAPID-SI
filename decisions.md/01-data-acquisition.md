@@ -1,5 +1,9 @@
 2. Development Log
 
+
+
+
+
 Entry 1: Initial Data Acquisition and Source Selection
 
 Date: December 12, 2026
@@ -58,6 +62,10 @@ Independent satellite-based surface wind observations for forecast validation.
 
 Learning Achievement: Learned how different meteorological datasets contribute to hurricane forecasting, including the distinction between observed storm intensity, AI-generated forecasts, environmental measurements, and satellite observations.
 
+
+
+
+
 Entry 2: Historical Data Selection and Preprocessing
 
 Date: December 12, 2026
@@ -87,6 +95,10 @@ Organized the information into a structured dataset for future machine learning 
 Reasoning: Using historical observations alongside existing AI forecasts provides the information needed to evaluate forecast errors and identify patterns associated with inaccurate predictions.
 
 Learning Achievement: Learned how to establish classification labels, align historical forecast data with observational records, and prepare time-dependent meteorological data for machine learning.
+
+
+
+
 
 Entry 3: Environmental and Satellite Feature Engineering
 
@@ -130,6 +142,10 @@ Reasoning: Preventing future information from entering the model is essential to
 
 Learning Achievement: Learned about feature engineering, microwave satellite observations, hurricane eyewall structure, and the importance of preventing temporal data leakage in predictive machine learning systems.
 
+
+
+
+
 Entry 4: Dataset Integration and Organization
 
 Date: December 12, 2026
@@ -161,6 +177,10 @@ Corresponding target values for model development and evaluation.
 Reasoning: Combining the different datasets allows the correction model to examine relationships between existing AI forecasts, actual hurricane intensity, environmental conditions, and storm structure.
 
 Learning Achievement: Learned how to integrate multiple scientific datasets into a unified machine learning dataset and organize input features alongside prediction targets.
+
+
+
+
 
 Entry 5: Preliminary Forecast Performance Analysis
 
@@ -202,6 +222,10 @@ Significance: These preliminary findings suggest that environmental and structur
 
 Learning Achievement: Learned how to examine forecast errors, identify potential systematic biases, and investigate relationships between meteorological conditions and rapid intensification.
 
+
+
+
+
 Entry 6: Evaluation of CYGNSS as an Independent Validation Source
 
 Date: December 12, 2026
@@ -217,6 +241,10 @@ CYGNSS underestimated wind speeds by approximately 61 knots in cases where actua
 Reasoning: An independent validation source must provide sufficiently reliable measurements under the conditions being evaluated. The observed discrepancy made CYGNSS unsuitable as a straightforward independent check for strong hurricane winds in this dataset.
 
 Learning Achievement: Learned that independent observational datasets have limitations and that validation sources must be evaluated for measurement reliability before being incorporated into a forecasting system.
+
+
+
+
 
 Entry 7: Clean Dataset Organization
 
