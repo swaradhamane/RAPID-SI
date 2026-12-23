@@ -1,0 +1,4 @@
+cases,n,raw_MAE,raw_bias,corrected_MAE,corrected_bias,range_coverage,range_width_kt
+All,673,7.3,-1.0,7.4,-0.6,0.8,22.0
+RI,61,15.5,-12.2,14.8,-9.9,0.69,34.7
+No RI,612,6.5,0.1,6.7,0.3,0.81,20.8
