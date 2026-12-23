@@ -1,0 +1,16 @@
+test,model,hit_rate,false_alarm_ratio,hits,misses,false_alarms,AUC,Brier,cases,n,MAE_kt,bias_kt,coverage,mean_width_kt
+RI detection,WeatherNext alone (forecast gain >= 30 kt),0.51,0.35,31.0,30.0,17.0,0.922,,,,,,,
+RI detection,"Logistic, all 16 inputs",0.79,0.58,48.0,13.0,67.0,0.926,0.09,,,,,,
+RI detection,"Logistic, no satellite",0.85,0.57,52.0,9.0,68.0,0.934,0.089,,,,,,
+RI detection,"Boosted trees, all 16 inputs",0.49,0.52,30.0,31.0,33.0,0.918,0.072,,,,,,
+24h wind error,WeatherNext raw,,,,,,,,All,673.0,7.3,-1.0,,
+24h wind error,WeatherNext raw,,,,,,,,RI,61.0,15.5,-12.2,,
+24h wind error,WeatherNext raw,,,,,,,,No RI,612.0,6.5,0.1,,
+24h wind error,"Corrected, all 16 inputs",,,,,,,,All,673.0,7.6,-0.0,,
+24h wind error,"Corrected, all 16 inputs",,,,,,,,RI,61.0,15.1,-12.2,,
+24h wind error,"Corrected, all 16 inputs",,,,,,,,No RI,612.0,6.9,1.2,,
+24h wind error,"Corrected, no satellite",,,,,,,,All,673.0,7.6,0.0,,
+24h wind error,"Corrected, no satellite",,,,,,,,RI,61.0,15.0,-12.2,,
+24h wind error,"Corrected, no satellite",,,,,,,,No RI,612.0,6.9,1.2,,
+10-90% range,Quantile trees,,,,,,,,All,673.0,,,0.62,15.9
+10-90% range,Quantile trees,,,,,,,,RI,61.0,,,0.52,23.4
