@@ -1,4 +1,4 @@
-# RAPID AI
+# RAPID-SI
 
 **Real-time Atmospheric Prediction of Intensification and Danger**
 
