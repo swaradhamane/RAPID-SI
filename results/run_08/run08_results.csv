@@ -1,0 +1,5 @@
+version,All_MAE,All_bias,RI_MAE,RI_bias,NoRI_MAE,NoRI_bias,Extreme50_MAE,Extreme50_bias,RI_flagged(W or Watch),Warnings,Warnings_below20,range_cov
+A: Run 07 best,7.5,0.2,13.4,-7.7,6.9,1.0,24.7,-23.9,57/61,80,25,0.79
+B: + perfect-setup flags,7.5,0.3,13.3,-7.8,6.9,1.1,24.7,-23.7,60/61,88,29,0.79
+C: + core-size boost expert,7.2,-0.3,12.7,-10.2,6.7,0.6,25.1,-25.1,57/61,80,25,0.79
+D: B + C,7.3,-0.2,12.7,-10.1,6.7,0.7,24.8,-24.8,60/61,88,29,0.8
