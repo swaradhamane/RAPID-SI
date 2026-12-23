@@ -1,0 +1,13 @@
+model,cutoff,caught,false_alarms,false_alarm_share,caught_of_30_WN_missed,AUC
+"Compact, no satellite, C=0.05",0.5,52/61 (85%),88,63%,23,0.935
+"Compact, no satellite, C=0.05",0.6,45/61 (74%),62,58%,17,0.935
+"Compact, no satellite, C=0.05",0.7,37/61 (61%),43,54%,9,0.935
+"Compact, no satellite, C=0.5",0.5,53/61 (87%),77,59%,24,0.928
+"Compact, no satellite, C=0.5",0.6,49/61 (80%),64,57%,20,0.928
+"Compact, no satellite, C=0.5",0.7,43/61 (70%),51,54%,14,0.928
+"Compact + satellite, C=0.05",0.5,54/61 (89%),81,60%,24,0.941
+"Compact + satellite, C=0.05",0.6,48/61 (79%),56,54%,20,0.941
+"Compact + satellite, C=0.05",0.7,40/61 (66%),37,48%,12,0.941
+"Compact + satellite, C=0.5",0.5,50/61 (82%),77,61%,21,0.933
+"Compact + satellite, C=0.5",0.6,50/61 (82%),65,57%,21,0.933
+"Compact + satellite, C=0.5",0.7,45/61 (74%),48,52%,16,0.933

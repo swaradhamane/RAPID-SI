@@ -1,0 +1,5 @@
+model,All_MAE,All_bias,RI_MAE,RI_bias,NoRI_MAE,NoRI_bias
+"Compact, no satellite, C=0.05",7.7,1.2,12.5,-5.9,7.3,1.9
+"Compact, no satellite, C=0.5",7.9,1.0,12.5,-5.1,7.4,1.6
+"Compact + satellite, C=0.05",7.7,1.1,13.0,-5.5,7.2,1.8
+"Compact + satellite, C=0.5",7.9,0.9,13.0,-4.7,7.3,1.5
