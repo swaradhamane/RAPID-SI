@@ -1,0 +1,6 @@
+version,All_MAE,All_bias,RI_MAE,RI_bias,NoRI_MAE,NoRI_bias
+WeatherNext raw,7.3,-1.0,15.5,-12.2,6.5,0.1
+Run 02 B mix,8.6,2.8,12.7,-4.5,8.2,3.5
+Gate: RI expert only when warned,8.6,1.6,12.6,-3.0,8.2,2.0
+Scale: RI expert x prob^2,7.6,0.3,13.0,-6.5,7.1,0.9
+Scale: RI expert x prob,7.8,1.4,12.2,-4.5,7.4,2.0

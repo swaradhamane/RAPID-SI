@@ -1,0 +1,6 @@
+model,caught,false_alarm_share,false_alarms,AUC
+WeatherNext alone,31/61 (51%),35%,17,0.922
+"Logistic, cutoff 0.5 (Run 01)",48/61 (79%),58%,67,0.926
+"Logistic, tuned cutoff",46/61 (75%),63%,80,0.926
+"Logistic+trees avg, cutoff 0.5",43/61 (70%),52%,47,0.93
+"Logistic+trees avg, tuned cutoff",48/61 (79%),62%,79,0.93
