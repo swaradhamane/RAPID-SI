@@ -1,0 +1,3 @@
+forecast,All_MAE,All_bias,RI_MAE,RI_bias,NoRI_MAE,NoRI_bias
+WeatherNext raw,8.1,-1.2,19.8,-18.9,6.4,1.3
+RAPID corrected,7.9,-0.5,17.9,-17.3,6.5,1.9
