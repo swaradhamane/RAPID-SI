@@ -1,0 +1,7 @@
+version,All_MAE,All_bias,RI_MAE,RI_bias,NoRI_MAE,NoRI_bias
+WeatherNext raw,7.3,-1.0,15.5,-12.2,6.5,0.1
+Run 01 correction,7.6,-0.0,15.1,-12.2,6.9,1.2
+"A: RI prob input, weight 1",7.8,-0.2,16.3,-13.2,7.0,1.1
+"A: RI prob input, weight 5",8.0,0.6,14.1,-9.2,7.4,1.6
+"A: RI prob input, weight 10",8.1,0.9,13.9,-8.2,7.5,1.8
+B: RI expert + normal expert,8.6,2.8,12.7,-4.5,8.2,3.5
