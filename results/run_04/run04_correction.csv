@@ -1,0 +1,5 @@
+features,All_MAE,All_bias,RI_MAE,RI_bias,NoRI_MAE,NoRI_bias
+No satellite,7.6,0.3,12.5,-6.5,7.1,1.0
+Old satellite (Run 01-03),7.6,0.3,13.0,-6.5,7.1,0.9
+Sensor-fixed satellite,7.6,0.3,13.1,-6.4,7.1,1.0
+Sensor-fixed + trends,7.6,0.3,13.3,-6.2,7.1,0.9

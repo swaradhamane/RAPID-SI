@@ -1,0 +1,5 @@
+features,caught,false_alarms,false_alarm_share,warnings_gaining_20kt_plus,AUC
+No satellite,41/61 (67%),47,53%,68%,0.928
+Old satellite (Run 01-03),43/61 (70%),47,52%,70%,0.93
+Sensor-fixed satellite,43/61 (70%),46,52%,71%,0.931
+Sensor-fixed + trends,42/61 (69%),47,53%,69%,0.931
